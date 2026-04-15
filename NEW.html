@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Patient Dashboard</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>HealthCare</h2>
+    <ul>
+      <li>Dashboard</li>
+      <li class="active">Patients</li>
+      <li>Settings</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+      <h2>Patients</h2>
+    </header>
+
+    <!-- Patient Info -->
+    <section class="card patient-card">
+      <div class="patient-info">
+        <img src="assets/profile.png" alt="profile"/>
+        <div>
+          <h3 id="name">Loading...</h3>
+          <p id="age"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chart -->
+    <section class="card chart-section">
+      <h3>Blood Pressure</h3>
+      <canvas id="bpChart"></canvas>
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
